@@ -8,6 +8,14 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.4.0](https://github.com/GoogleCloudPlatform/terraform-google-agent-registry/compare/v0.3.4...v0.4.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([9734a4c](https://github.com/GoogleCloudPlatform/terraform-google-agent-registry/commit/9734a4c33bee33675b72062ffc58ba6da244db62))
+* **deps:** Update Terraform Google Provider to v8 ([afd8dc9](https://github.com/GoogleCloudPlatform/terraform-google-agent-registry/commit/afd8dc9ceaf37c8ef3fc560e4af63943648b995d))
+
 ## [0.3.4](https://github.com/GoogleCloudPlatform/terraform-google-agent-registry/compare/v0.3.3...v0.3.4) (2026-05-18)
 
 
