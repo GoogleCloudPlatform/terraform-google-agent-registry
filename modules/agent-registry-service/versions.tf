@@ -38,9 +38,9 @@ terraform {
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-agent-registry:agent-registry-service/v0.3.4"
+    module_name = "blueprints/terraform/terraform-google-agent-registry:agent-registry-service/v0.4.0"
   }
   provider_meta "google-beta" {
-    module_name = "blueprints/terraform/terraform-google-agent-registry:agent-registry-service/v0.3.4"
+    module_name = "blueprints/terraform/terraform-google-agent-registry:agent-registry-service/v0.4.0"
   }
 }
